@@ -1,0 +1,52 @@
+.controlsContainer{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:12px;
+  width: min(900px, 100%);
+  margin: 0 auto;
+  align-items: center;
+}
+
+.chipsContainer{
+  display:flex;
+  flex-wrap:nowrap; 
+  gap:8px;
+  justify-content:center;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  white-space:nowrap;
+}
+
+.chip{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid #ccc;
+  background:#fff;
+  padding:6px 10px;
+  border-radius:14px;
+  font-size:13px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+
+.chip.active{
+  background:#007bff;
+  color:#fff;
+  border-color:#007bff;
+}
+
+.chip:disabled{
+  opacity:0.6;
+  cursor:not-allowed;
+}
+
+.legendContainer{
+  margin-top:8px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+.legendSvg{max-width:760px;width:100%}
+.legendText{fill:#333}
+.legendVarName{fill:#222;font-weight:600}

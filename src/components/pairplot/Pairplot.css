@@ -1,0 +1,27 @@
+.pairplotDivContainer{
+  width:100%;
+  flex:1;
+  min-height:420px;
+  background:#fafafa;
+  border:1px solid #ddd;
+  border-radius:4px;
+  overflow:auto;
+}
+
+.pairplotDivContainer svg{display:block;width:100%;height:auto}
+
+.pairplotDivContainer .brush .selection{fill:steelblue;fill-opacity:0.18;stroke:steelblue}
+
+.pairplotDivContainer .pairplotPoint{cursor:pointer;transition:opacity .2s,stroke .2s}
+.pairplotDivContainer .pairplotPoint:hover{stroke:#000;stroke-width:1}
+
+.pairplotDivContainer .cell--active .cellBackground{stroke:#ff7f0e;stroke-width:3px}
+.pairplotDivContainer .cell--colorActive .cellBackground{stroke:#6a1b9a;stroke-width:3px}
+
+.pairplotDivContainer .colorLegend{font-family:sans-serif;fill:#333}
+.pairplotDivContainer .colorLegend .legendLabel{fill:#333}
+.pairplotDivContainer .colorLegend .legendSwatch{stroke:#ccc}
+.pairplotDivContainer .colorLegend .legendGradient{rx:2;ry:2}
+
+.pairplotDivContainer.pairplot-has-selection .pairplotPoint { opacity: 0.25; }
+.pairplotDivContainer .pairplotPoint.selected { opacity: 1; stroke: #333; stroke-width: 1; }
